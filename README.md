@@ -1,38 +1,15 @@
 # Krittapat Tragoolpua, Pooh
 
-Computer Engineering student at **CEDT, Chulalongkorn University**
+Computer Engineering student at **CEDT, Chulalongkorn University**, building backend, cloud and applied AI systems.
+
+[LinkedIn](https://www.linkedin.com/in/krittapat-tragoolpua/) · [CS-M](https://csm-health.com)
 
 ## Focus
 
+* **Backend & Data Systems:** FastAPI, Node.js, PostgreSQL, MySQL, MongoDB, data pipelines
 * **Platform & Infrastructure:** Kubernetes, CI/CD, observability, performance
-* **Backend & Data Systems:** Node.js, MySQL, MongoDB, data pipelines
-* **Automation & Operations:** workflow automation, analytics, system optimization
-* **Business & Transaction Systems:** e-commerce, logistics, scalable services
-* **AI & HealthTech:** applied AI and digital health research
-
-## Experience
-
-### DevOps Engineer Trainee @ NIPA Cloud
-
-Worked on cloud-native infrastructure and performance engineering.
-
-* Built and deployed a microservices-based system on Kubernetes
-* Managed a 3-node Kubernetes cluster with kubeadm, containerd, and Cilium
-* Built optimized production Docker images and CI/CD pipelines with GitHub Actions
-* Deployed services with Helm and implemented monitoring with Prometheus and Grafana
-* Benchmarked NGINX, Traefik, HAProxy, and APISIX Ingress Controllers using k6
-
-**Article:** https://medium.com/@worapob0701/the-ultimate-k8s-ingress-showdown-nginx-vs-traefik-vs-haproxy-vs-apisix-da886c4ee013  
-
-### Performance Control & Automation Intern @ Shopee SPX Express
-
-Worked on operational data systems, automation, and performance analysis across large-scale logistics operations.
-
-* Built automated data pipelines for monitoring outbound backlog across multiple Sortation Centers
-* Developed workflow automation using Google Apps Script and n8n, reducing recurring manual workload
-* Performed root-cause and bottleneck analysis using percentile-based statistics and what-if simulations
-* Built historical performance data pipelines with recovery and idempotent processing
-* Developed an internal multi-agent AI assistant for operational data querying and decision support
+* **Applied AI & HealthTech:** pose estimation, AI-assisted screening, digital health research
+* **Testing & Automation:** pytest, Playwright, k6, workflow automation
 
 ## Featured Projects
 
@@ -42,36 +19,40 @@ A startup I'm building with friends: an iOS app and backend for AI-assisted hear
 * Built backend services with FastAPI and PostgreSQL (Supabase)
 * Built the iOS app in Swift
 * Set up automated tests with pytest that run in CI on every pull request
-* Deployed and managed services on AWS Lightsail, with private networking to the AI inference modules
+* Deployed services on AWS Lightsail and set up a private network connecting the backend to the AI modules
 
 **Website:** https://csm-health.com  
 
 ### O-RA Osteoarthritis Rehabilitation Assistant
-AI-powered rehabilitation platform using real-time pose estimation and joint-angle analysis for home-based osteoarthritis rehabilitation.
+AI rehabilitation platform with real-time pose estimation, joint-angle analysis and physics-based fall detection. Regeneron ISEF 2023 Grand Award, evaluated in a published clinical study.
 
 **Website:** https://ora-website-five.vercel.app/  
 **Repository:** https://github.com/racpooh/ora-website  
 **Research:** https://pubmed.ncbi.nlm.nih.gov/41985075/  
 
+## Experience
+
+* **Performance Control Intern @ Shopee SPX Express** (2026): data pipelines, workflow automation, multi-agent AI assistant
+* **DevOps Engineer Trainee @ NIPA Cloud** (2025): Kubernetes, CI/CD, Helm, Prometheus/Grafana · [Ingress benchmark article](https://medium.com/@worapob0701/the-ultimate-k8s-ingress-showdown-nginx-vs-traefik-vs-haproxy-vs-apisix-da886c4ee013)
+
+More details on [LinkedIn](https://www.linkedin.com/in/krittapat-tragoolpua/).
+
 ## Tech Stack
 
-**Infrastructure & DevOps**
-Docker · Kubernetes · Helm · GitHub Actions · CI/CD · Linux · Cilium
-
-**Observability & Performance**
-Prometheus · Grafana · k6
-
 **Backend & Data**
-Node.js · Express.js · FastAPI · MySQL · PostgreSQL (Supabase) · MongoDB · REST APIs
+FastAPI · Node.js · Express.js · PostgreSQL (Supabase) · MySQL · MongoDB · REST APIs
 
 **Mobile & Frontend**
 Swift · Next.js · React · TypeScript
 
-**Testing**
-pytest · Postman · Playwright
+**Infrastructure & DevOps**
+Docker · Kubernetes · Helm · GitHub Actions · AWS Lightsail · Linux · Cilium
+
+**Testing & Observability**
+pytest · Postman · Playwright · k6 · Prometheus · Grafana
 
 **Automation & Analytics**
-n8n · Google Apps Script · Looker Studio · Data Pipelines
+n8n · Google Apps Script · Looker Studio
 
 **AI / Applied Research**
 Pose Estimation · Multi-Agent Systems · LLM-based Data Querying
