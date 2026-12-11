@@ -34,10 +34,19 @@ Worked on operational data systems, automation, and performance analysis across 
 * Built historical performance data pipelines with recovery and idempotent processing
 * Developed an internal multi-agent AI assistant for operational data querying and decision support
 
-## Featured Project
+## Featured Projects
+
+### CS-M Tools – Cardiac Self-Monitoring
+A startup I'm building with friends: an iOS app and backend for AI-assisted heart health screening at home. It's for screening only, not for diagnosis.
+
+* Built backend services with FastAPI and PostgreSQL (Supabase)
+* Built the iOS app in Swift
+* Set up automated tests with pytest that run in CI on every pull request
+* Deployed and managed services on AWS Lightsail, with private networking to the AI inference modules
+
+**Website:** https://csm-health.com  
 
 ### O-RA Osteoarthritis Rehabilitation Assistant
-
 AI-powered rehabilitation platform using real-time pose estimation and joint-angle analysis for home-based osteoarthritis rehabilitation.
 
 **Website:** https://ora-website-five.vercel.app/  
@@ -53,13 +62,16 @@ Docker · Kubernetes · Helm · GitHub Actions · CI/CD · Linux · Cilium
 Prometheus · Grafana · k6
 
 **Backend & Data**
-Node.js · Express.js · MySQL · MongoDB · REST APIs
+Node.js · Express.js · FastAPI · MySQL · PostgreSQL (Supabase) · MongoDB · REST APIs
+
+**Mobile & Frontend**
+Swift · Next.js · React · TypeScript
+
+**Testing**
+pytest · Postman · Playwright
 
 **Automation & Analytics**
 n8n · Google Apps Script · Looker Studio · Data Pipelines
-
-**Frontend**
-Next.js · React · TypeScript
 
 **AI / Applied Research**
 Pose Estimation · Multi-Agent Systems · LLM-based Data Querying
