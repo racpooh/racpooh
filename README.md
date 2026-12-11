@@ -32,7 +32,7 @@ AI rehabilitation platform with real-time pose estimation, joint-angle analysis 
 
 ## Experience
 
-* **Performance Control Intern @ Shopee SPX Express** (2026): data pipelines, workflow automation, multi-agent AI assistant
+* **Operational Performance and Automation Intern @ Shopee SPX Express** (2026): data pipelines, workflow automation, multi-agent AI assistant
 * **DevOps Engineer Trainee @ NIPA Cloud** (2025): Kubernetes, CI/CD, Helm, Prometheus/Grafana · [Ingress benchmark article](https://medium.com/@worapob0701/the-ultimate-k8s-ingress-showdown-nginx-vs-traefik-vs-haproxy-vs-apisix-da886c4ee013)
 
 More details on [LinkedIn](https://www.linkedin.com/in/krittapat-tragoolpua/).
